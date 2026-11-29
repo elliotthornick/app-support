@@ -5,7 +5,7 @@ title: Privacy Policy
 # Privacy Policy — Elliott Hornick apps
 Last updated: November 21, 2026
 
-This policy covers the iOS apps **iControl Snap**, **RPR: Roll Punch Repeat**, and **Gassy Capys**, published by Elliott Hornick ("we," "the developer"). Contact: joshhornick@gmail.com
+This policy covers the iOS apps **iControl Snap**, **RPR: Roll Punch Repeat**, and **Gassy Capys**, published by Elliott Hornick ("we," "the developer"). Contact: support@jaeforge.com
 
 ### The short version
 These apps have no user accounts and the developer runs no servers that receive your personal data. What you create in the apps stays on your device unless you choose to share it.
@@ -34,4 +34,4 @@ These apps are not directed at children under 13 and do not knowingly collect da
 If this policy changes, the updated version will be posted at this URL with a new "last updated" date.
 
 ### Contact
-Questions: joshhornick@gmail.com
+Questions: support@jaeforge.com
