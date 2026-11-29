@@ -5,6 +5,7 @@ title: Support
 # Support — Elliott Hornick apps
 Need help with **iControl Snap**, **RPR: Roll Punch Repeat**, or **Gassy Capys**?
 Email: joshhornick@gmail.com — please include your app name, iPhone model, and iOS version.
+Phone: [(701) 660-5061](tel:+17016605061)
 
 Quick answers:
 - **Restore a purchase:** in the app, use "Restore Purchases" (App Store purchases are tied to your Apple ID).
